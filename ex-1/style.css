@@ -1,7 +1,47 @@
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+/* --- กระบวนการหลัก: การประกาศตัวแปร Global (CSS Variables) ตามตารางข้อมูล --- */
+:root {
+  /* --- กระบวนการย่อย: กำหนดตัวแปรหมวดสี (Colors) --- */
+  --color-branding: #ff7f50;
+  --color-secondary: cornsilk;
+  --color-highlight: #d2691e;
+  --color-muted: #a9a9a9;
+
+  /* --- กระบวนการย่อย: กำหนดตัวแปรหมวดขนาดตัวอักษร (Font Sizes) --- */
+  --font-size-small: 12px;
+  --font-size-medium: 16px;
+  --font-size-large: 20px;
+  --font-size-extra-large: 30px;
+  --font-size-double-extra-large: 50px;
+  --font-size-triple-extra-large: 100px;
+
+  /* --- กระบวนการย่อย: กำหนดตัวแปรหมวด Padding --- */
+  --padding-level-1: 1px;
+  --padding-level-2: 5px;
+  --padding-level-3: 10px;
+  --padding-level-4: 15px;
+  --padding-level-5: 20px;
+
+  /* --- กระบวนการย่อย: กำหนดตัวแปรหมวด Margin (ประกาศเผื่อไว้ตามตาราง) --- */
+  --margin-level-1: 1px;
+  --margin-level-2: 5px;
+  --margin-level-3: 10px;
+  --margin-level-4: 15px;
+  --margin-level-5: 20px;
 }
 
-/* Start coding here */
+/* --- กระบวนการหลัก: การกำหนด Style ให้กับองค์ประกอบ .introduction ตาม Requirement --- */
+.introduction {
+  /* --- กระบวนการย่อย: กำหนดสีพื้นหลังเป็น Secondary Color --- */
+  background-color: var(--color-secondary);
+
+  /* --- กระบวนการย่อย: กำหนด Padding เป็น Level 5 (20px) --- */
+  padding: var(--padding-level-5);
+}
+
+.introduction h1 {
+  /* --- กระบวนการย่อย: กำหนดสีตัวอักษร h1 เป็น Branding Color --- */
+  color: var(--color-branding);
+
+  /* --- กระบวนการย่อย: กำหนดขนาดตัวอักษร h1 เป็น Triple Extra Large (100px) --- */
+  font-size: var(--font-size-triple-extra-large);
+}
